@@ -1,5 +1,9 @@
 # Boccaccio
 
+<p align="center"><img src="docs/tela.webp" alt="Editor do Boccaccio com página em pergaminho, barra de formatação e painel de design da página" width="100%"></p>
+
+**[▶ Abrir o editor](https://ramonvibe.github.io/boccaccio/)** · *EN:* A book editor that runs in the browser with nothing to install. Write page by page, wrap text around images, pick a background per page (paper, parchment, night or your own image) and export to PDF. Your work stays in your browser.
+
 Editor de livros no navegador. Sem instalação de pacotes.
 
 ## Abrir
